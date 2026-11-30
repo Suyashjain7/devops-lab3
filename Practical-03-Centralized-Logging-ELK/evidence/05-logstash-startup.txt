@@ -1,0 +1,60 @@
+lab3-logstash  |       "user_agent" => "Mozilla/5.0",
+lab3-logstash  |           "method" => "GET",
+lab3-logstash  |      "application" => "nginx"
+lab3-logstash  | }
+lab3-logstash  | {
+lab3-logstash  |             "host" => {
+lab3-logstash  |         "name" => "fb08d3902003"
+lab3-logstash  |     },
+lab3-logstash  |        "client_ip" => "192.168.1.12",
+lab3-logstash  |            "event" => {
+lab3-logstash  |         "original" => "192.168.1.12 - - [26/Nov/2026:10:02:00 +0000] \"POST /login HTTP/1.1\" 302 120 \"-\" \"Mozilla/5.0\""
+lab3-logstash  |     },
+lab3-logstash  |        "timestamp" => "26/Nov/2026:10:02:00 +0000",
+lab3-logstash  |         "response" => 302,
+lab3-logstash  |       "@timestamp" => 2026-11-26T10:02:00.000Z,
+lab3-logstash  |          "message" => "192.168.1.12 - - [26/Nov/2026:10:02:00 +0000] \"POST /login HTTP/1.1\" 302 120 \"-\" \"Mozilla/5.0\"",
+lab3-logstash  |         "@version" => "1",
+lab3-logstash  |         "referrer" => "-",
+lab3-logstash  |            "ident" => "-",
+lab3-logstash  |     "http_version" => "1.1",
+lab3-logstash  |             "auth" => "-",
+lab3-logstash  |          "request" => "/login",
+lab3-logstash  |              "log" => {
+lab3-logstash  |         "file" => {
+lab3-logstash  |             "path" => "/usr/share/logstash/logs/access.log"
+lab3-logstash  |         }
+lab3-logstash  |     },
+lab3-logstash  |            "bytes" => 120,
+lab3-logstash  |       "user_agent" => "Mozilla/5.0",
+lab3-logstash  |           "method" => "POST",
+lab3-logstash  |      "application" => "nginx"
+lab3-logstash  | }
+lab3-logstash  | {
+lab3-logstash  |             "host" => {
+lab3-logstash  |         "name" => "fb08d3902003"
+lab3-logstash  |     },
+lab3-logstash  |        "client_ip" => "192.168.1.14",
+lab3-logstash  |            "event" => {
+lab3-logstash  |         "original" => "192.168.1.14 - - [26/Nov/2026:10:04:00 +0000] \"GET /api/status HTTP/1.1\" 200 320 \"-\" \"Mozilla/5.0\""
+lab3-logstash  |     },
+lab3-logstash  |        "timestamp" => "26/Nov/2026:10:04:00 +0000",
+lab3-logstash  |         "response" => 200,
+lab3-logstash  |       "@timestamp" => 2026-11-26T10:04:00.000Z,
+lab3-logstash  |          "message" => "192.168.1.14 - - [26/Nov/2026:10:04:00 +0000] \"GET /api/status HTTP/1.1\" 200 320 \"-\" \"Mozilla/5.0\"",
+lab3-logstash  |         "@version" => "1",
+lab3-logstash  |         "referrer" => "-",
+lab3-logstash  |            "ident" => "-",
+lab3-logstash  |     "http_version" => "1.1",
+lab3-logstash  |             "auth" => "-",
+lab3-logstash  |          "request" => "/api/status",
+lab3-logstash  |              "log" => {
+lab3-logstash  |         "file" => {
+lab3-logstash  |             "path" => "/usr/share/logstash/logs/access.log"
+lab3-logstash  |         }
+lab3-logstash  |     },
+lab3-logstash  |            "bytes" => 320,
+lab3-logstash  |       "user_agent" => "Mozilla/5.0",
+lab3-logstash  |           "method" => "GET",
+lab3-logstash  |      "application" => "nginx"
+lab3-logstash  | }

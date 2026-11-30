@@ -1,0 +1,150 @@
+lab3-kibana  |     at TaskMetricsService.end (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/task_metrics.js:41:7)
+lab3-kibana  |     at Object.runTask (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/tasks/configuration.js:121:9)
+lab3-kibana  |     at Object.run (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/task.js:50:30)
+lab3-kibana  |     at /usr/share/kibana/node_modules/@kbn/task-manager-plugin/server/task_running/task_runner.js:422:24
+lab3-kibana  | [2026-11-26T15:29:40.901+00:00][WARN ][plugins.securitySolution.telemetry_events.sender.task.filterlists] Failed to set telemetry filterlist artifact Error: No manifest url for version undefined
+lab3-kibana  |     at Artifact.getManifestUrl (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/artifact.js:128:13)
+lab3-kibana  |     at Artifact.getArtifact (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/artifact.js:87:36)
+lab3-kibana  |     at Object.runTask (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/tasks/filterlists.js:36:58)
+lab3-kibana  |     at SecurityTelemetryTask.runTask (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/task.js:115:26)
+lab3-kibana  |     at processTicksAndRejections (node:internal/process/task_queues:104:5)
+lab3-kibana  |     at Object.run (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/task.js:50:30)
+lab3-kibana  |     at /usr/share/kibana/node_modules/@kbn/task-manager-plugin/server/task_running/task_runner.js:422:24
+lab3-kibana  | [2026-11-26T15:29:40.983+00:00][WARN ][plugins.securitySolution.telemetry_events.sender] Error sending events AxiosError: Request failed with status code 400
+lab3-kibana  |     at settle (/usr/share/kibana/node_modules/axios/dist/node/axios.cjs:2530:12)
+lab3-kibana  |     at IncomingMessage.handleStreamEnd (/usr/share/kibana/node_modules/axios/dist/node/axios.cjs:4772:11)
+lab3-kibana  |     at IncomingMessage.emit (node:events:526:24)
+lab3-kibana  |     at endReadableNT (node:internal/streams/readable:1783:12)
+lab3-kibana  |     at processTicksAndRejections (node:internal/process/task_queues:90:21)
+lab3-kibana  |     at Axios.request (/usr/share/kibana/node_modules/axios/dist/node/axios.cjs:6308:43)
+lab3-kibana  |     at processTicksAndRejections (node:internal/process/task_queues:104:5)
+lab3-kibana  |     at TelemetryEventsSender.sendEvents (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/sender.js:320:20)
+lab3-kibana  |     at TelemetryEventsSender.sendOnDemand (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/sender.js:256:7)
+lab3-kibana  |     at TaskMetricsService.end (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/task_metrics.js:41:7)
+lab3-kibana  |     at Object.runTask (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/tasks/timelines_diagnostic.js:71:9)
+lab3-kibana  |     at Object.run (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/task.js:50:30)
+lab3-kibana  |     at /usr/share/kibana/node_modules/@kbn/task-manager-plugin/server/task_running/task_runner.js:422:24
+lab3-kibana  | [2026-11-26T15:29:41.299+00:00][WARN ][plugins.securitySolution.telemetry_events.sender] Error sending events AxiosError: Request failed with status code 400
+lab3-kibana  |     at settle (/usr/share/kibana/node_modules/axios/dist/node/axios.cjs:2530:12)
+lab3-kibana  |     at IncomingMessage.handleStreamEnd (/usr/share/kibana/node_modules/axios/dist/node/axios.cjs:4772:11)
+lab3-kibana  |     at IncomingMessage.emit (node:events:526:24)
+lab3-kibana  |     at endReadableNT (node:internal/streams/readable:1783:12)
+lab3-kibana  |     at processTicksAndRejections (node:internal/process/task_queues:90:21)
+lab3-kibana  |     at Axios.request (/usr/share/kibana/node_modules/axios/dist/node/axios.cjs:6308:43)
+lab3-kibana  |     at processTicksAndRejections (node:internal/process/task_queues:104:5)
+lab3-kibana  |     at TelemetryEventsSender.sendEvents (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/sender.js:320:20)
+lab3-kibana  |     at TelemetryEventsSender.sendOnDemand (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/sender.js:256:7)
+lab3-kibana  |     at TaskMetricsService.end (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/task_metrics.js:41:7)
+lab3-kibana  |     at Object.runTask (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/tasks/filterlists.js:57:9)
+lab3-kibana  |     at Object.run (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/task.js:50:30)
+lab3-kibana  |     at /usr/share/kibana/node_modules/@kbn/task-manager-plugin/server/task_running/task_runner.js:422:24
+lab3-kibana  | [2026-11-26T15:29:41.553+00:00][INFO ][plugins.securitySolution.telemetry_events.sender.task] Running ingest stats task
+lab3-kibana  | [2026-11-26T15:29:41.809+00:00][WARN ][plugins.securitySolution.health-diagnostic] Error getting health diagnostic queries Error: No manifest url for version undefined
+lab3-kibana  |     at Artifact.getManifestUrl (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/artifact.js:128:13)
+lab3-kibana  |     at Artifact.getArtifact (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/artifact.js:87:36)
+lab3-kibana  |     at HealthDiagnosticServiceImpl.healthQueries (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/diagnostic/health_diagnostic_service.js:382:86)
+lab3-kibana  |     at HealthDiagnosticServiceImpl.getRunnableHealthQueries (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/diagnostic/health_diagnostic_service.js:325:38)
+lab3-kibana  |     at HealthDiagnosticServiceImpl.runHealthDiagnosticQueries (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/diagnostic/health_diagnostic_service.js:85:32)
+lab3-kibana  |     at Object.run (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/diagnostic/health_diagnostic_service.js:262:40)
+lab3-kibana  |     at /usr/share/kibana/node_modules/@kbn/task-manager-plugin/server/task_running/task_runner.js:425:28
+lab3-kibana  |     at withSpan (/usr/share/kibana/node_modules/@kbn/apm-utils/src/with_span.js:92:14)
+lab3-kibana  |     at processTicksAndRejections (node:internal/process/task_queues:104:5)
+lab3-kibana  | [2026-11-26T15:29:41.820+00:00][WARN ][plugins.securitySolution.health-diagnostic] Error getting health diagnostic queries Error: No manifest url for version undefined
+lab3-kibana  |     at Artifact.getManifestUrl (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/artifact.js:128:13)
+lab3-kibana  |     at Artifact.getArtifact (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/artifact.js:87:36)
+lab3-kibana  |     at HealthDiagnosticServiceImpl.healthQueries (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/diagnostic/health_diagnostic_service.js:382:147)
+lab3-kibana  |     at HealthDiagnosticServiceImpl.getRunnableHealthQueries (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/diagnostic/health_diagnostic_service.js:325:38)
+lab3-kibana  |     at HealthDiagnosticServiceImpl.runHealthDiagnosticQueries (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/diagnostic/health_diagnostic_service.js:85:32)
+lab3-kibana  |     at Object.run (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/diagnostic/health_diagnostic_service.js:262:40)
+lab3-kibana  |     at /usr/share/kibana/node_modules/@kbn/task-manager-plugin/server/task_running/task_runner.js:425:28
+lab3-kibana  |     at withSpan (/usr/share/kibana/node_modules/@kbn/apm-utils/src/with_span.js:92:14)
+lab3-kibana  |     at processTicksAndRejections (node:internal/process/task_queues:104:5)
+lab3-kibana  | [2026-11-26T15:29:41.928+00:00][INFO ][plugins.securitySolution.telemetry_events.sender.task] Got ingest stats, about to publish EBT events
+lab3-kibana  | [2026-11-26T15:29:42.333+00:00][INFO ][plugins.securitySolution.telemetry_events.sender.task.indices-metadata] Sent data streams
+lab3-kibana  | [2026-11-26T15:29:42.335+00:00][INFO ][plugins.securitySolution.telemetry_events.sender.task.indices-metadata] Sent indices settings
+lab3-kibana  | [2026-11-26T15:29:42.399+00:00][INFO ][plugins.cases.cases.analyticsV2] cases-analyticsV2: reconciliation processed=0 lastRunAt=<none> newLastRunAt=2026-11-26T15:29:41.807Z
+lab3-kibana  | [2026-11-26T15:29:42.503+00:00][WARN ][plugins.securitySolution.telemetry_events.sender] Error sending events AxiosError: Request failed with status code 400
+lab3-kibana  |     at settle (/usr/share/kibana/node_modules/axios/dist/node/axios.cjs:2530:12)
+lab3-kibana  |     at IncomingMessage.handleStreamEnd (/usr/share/kibana/node_modules/axios/dist/node/axios.cjs:4772:11)
+lab3-kibana  |     at IncomingMessage.emit (node:events:526:24)
+lab3-kibana  |     at endReadableNT (node:internal/streams/readable:1783:12)
+lab3-kibana  |     at processTicksAndRejections (node:internal/process/task_queues:90:21)
+lab3-kibana  |     at Axios.request (/usr/share/kibana/node_modules/axios/dist/node/axios.cjs:6308:43)
+lab3-kibana  |     at processTicksAndRejections (node:internal/process/task_queues:104:5)
+lab3-kibana  |     at TelemetryEventsSender.sendEvents (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/sender.js:320:20)
+lab3-kibana  |     at TelemetryEventsSender.sendOnDemand (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/sender.js:256:7)
+lab3-kibana  |     at TaskMetricsService.end (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/task_metrics.js:41:7)
+lab3-kibana  |     at Object.runTask (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/tasks/ingest_pipelines_stats.js:57:9)
+lab3-kibana  |     at Object.run (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/task.js:50:30)
+lab3-kibana  |     at /usr/share/kibana/node_modules/@kbn/task-manager-plugin/server/task_running/task_runner.js:422:24
+lab3-kibana  | [2026-11-26T15:29:42.505+00:00][INFO ][plugins.securitySolution.telemetry_events.sender.task.indices-metadata] Ingest stats task completed
+lab3-kibana  | [2026-11-26T15:29:42.538+00:00][INFO ][plugins.securitySolution.telemetry_events.sender.task.indices-metadata] Sent indices stats
+lab3-kibana  | [2026-11-26T15:29:42.645+00:00][INFO ][plugins.securitySolution.telemetry_events.sender.task.indices-metadata] Sent ILM stats
+lab3-kibana  | [2026-11-26T15:29:42.808+00:00][INFO ][plugins.securitySolution.telemetry_events.sender.task.indices-metadata] Sent ILM policies
+lab3-kibana  | [2026-11-26T15:29:42.810+00:00][INFO ][plugins.securitySolution.telemetry_events.sender.task.indices-metadata] Sent index templates
+lab3-kibana  | [2026-11-26T15:29:42.811+00:00][INFO ][plugins.securitySolution.telemetry_events.sender.task.indices-metadata] Sent EBT events
+lab3-kibana  | [2026-11-26T15:29:42.858+00:00][INFO ][plugins.cases.cases.analyticsV2] cases-analyticsV2: activity reconciliation processed=0 lastRunAt=<none> newLastRunAt=2026-11-26T15:29:42.400Z
+lab3-kibana  | [2026-11-26T15:29:43.350+00:00][WARN ][plugins.securitySolution.telemetry_events.sender] Error sending events AxiosError: Request failed with status code 400
+lab3-kibana  |     at settle (/usr/share/kibana/node_modules/axios/dist/node/axios.cjs:2530:12)
+lab3-kibana  |     at IncomingMessage.handleStreamEnd (/usr/share/kibana/node_modules/axios/dist/node/axios.cjs:4772:11)
+lab3-kibana  |     at IncomingMessage.emit (node:events:526:24)
+lab3-kibana  |     at endReadableNT (node:internal/streams/readable:1783:12)
+lab3-kibana  |     at processTicksAndRejections (node:internal/process/task_queues:90:21)
+lab3-kibana  |     at Axios.request (/usr/share/kibana/node_modules/axios/dist/node/axios.cjs:6308:43)
+lab3-kibana  |     at processTicksAndRejections (node:internal/process/task_queues:104:5)
+lab3-kibana  |     at TelemetryEventsSender.sendEvents (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/sender.js:320:20)
+lab3-kibana  |     at TelemetryEventsSender.sendOnDemand (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/sender.js:256:7)
+lab3-kibana  |     at TaskMetricsService.end (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/task_metrics.js:41:7)
+lab3-kibana  |     at Object.runTask (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/tasks/custom_response_actions_rule.js:67:11)
+lab3-kibana  |     at Object.run (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/task.js:50:30)
+lab3-kibana  |     at /usr/share/kibana/node_modules/@kbn/task-manager-plugin/server/task_running/task_runner.js:422:24
+lab3-kibana  | [2026-11-26T15:29:43.483+00:00][INFO ][plugins.cases.cases.analyticsV2] cases-analyticsV2: attachments reconciliation processed=0 lastRunAt=<none> newLastRunAt=2026-11-26T15:29:42.873Z
+lab3-kibana  | [2026-11-26T15:29:43.532+00:00][WARN ][plugins.securitySolution.telemetry_events.sender] Error sending events AxiosError: Request failed with status code 400
+lab3-kibana  |     at settle (/usr/share/kibana/node_modules/axios/dist/node/axios.cjs:2530:12)
+lab3-kibana  |     at IncomingMessage.handleStreamEnd (/usr/share/kibana/node_modules/axios/dist/node/axios.cjs:4772:11)
+lab3-kibana  |     at IncomingMessage.emit (node:events:526:24)
+lab3-kibana  |     at endReadableNT (node:internal/streams/readable:1783:12)
+lab3-kibana  |     at processTicksAndRejections (node:internal/process/task_queues:90:21)
+lab3-kibana  |     at Axios.request (/usr/share/kibana/node_modules/axios/dist/node/axios.cjs:6308:43)
+lab3-kibana  |     at processTicksAndRejections (node:internal/process/task_queues:104:5)
+lab3-kibana  |     at TelemetryEventsSender.sendEvents (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/sender.js:320:20)
+lab3-kibana  |     at TelemetryEventsSender.sendOnDemand (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/sender.js:256:7)
+lab3-kibana  |     at TaskMetricsService.end (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/task_metrics.js:41:7)
+lab3-kibana  |     at Object.runTask (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/tasks/indices.metadata.js:177:9)
+lab3-kibana  |     at Object.run (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/task.js:50:30)
+lab3-kibana  |     at /usr/share/kibana/node_modules/@kbn/task-manager-plugin/server/task_running/task_runner.js:422:24
+lab3-kibana  | [2026-11-26T15:29:43.800+00:00][WARN ][plugins.securitySolution.telemetry_events.sender] Error sending events AxiosError: Request failed with status code 400
+lab3-kibana  |     at settle (/usr/share/kibana/node_modules/axios/dist/node/axios.cjs:2530:12)
+lab3-kibana  |     at IncomingMessage.handleStreamEnd (/usr/share/kibana/node_modules/axios/dist/node/axios.cjs:4772:11)
+lab3-kibana  |     at IncomingMessage.emit (node:events:526:24)
+lab3-kibana  |     at endReadableNT (node:internal/streams/readable:1783:12)
+lab3-kibana  |     at processTicksAndRejections (node:internal/process/task_queues:90:21)
+lab3-kibana  |     at Axios.request (/usr/share/kibana/node_modules/axios/dist/node/axios.cjs:6308:43)
+lab3-kibana  |     at processTicksAndRejections (node:internal/process/task_queues:104:5)
+lab3-kibana  |     at TelemetryEventsSender.sendEvents (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/sender.js:320:20)
+lab3-kibana  |     at TelemetryEventsSender.sendOnDemand (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/sender.js:256:7)
+lab3-kibana  |     at TaskMetricsService.end (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/task_metrics.js:41:7)
+lab3-kibana  |     at Object.runTask (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/tasks/security_lists.js:110:9)
+lab3-kibana  |     at Object.run (/usr/share/kibana/node_modules/@kbn/security-solution-plugin/server/lib/telemetry/task.js:50:30)
+lab3-kibana  |     at /usr/share/kibana/node_modules/@kbn/task-manager-plugin/server/task_running/task_runner.js:422:24
+lab3-kibana  | [2026-11-26T15:29:44.592+00:00][INFO ][plugins.discoveries] AD 2.0 managed workflows installed: 7/7
+lab3-kibana  | [2026-11-26T15:29:44.594+00:00][INFO ][plugins.significant_events] Significant events managed workflows installed
+lab3-kibana  | [2026-11-26T15:29:44.688+00:00][WARN ][plugins.taskManager] Poll interval configuration changing from 3249 to 3086 after seeing 0 "too many request" and/or "execute [inline] script" error(s) and/or "cluster_block_exception" error(s).
+lab3-kibana  | [2026-11-26T15:29:45.407+00:00][INFO ][plugins.workflowsManagement] Disabled 0 workflows across all spaces (0 failures)
+lab3-kibana  | [2026-11-26T15:29:45.529+00:00][WARN ][plugins.alerting] Retrying Elasticsearch operation after [2s] due to error: TimeoutError: Request timed out TimeoutError: Request timed out
+lab3-kibana  |     at runRequest (/usr/share/kibana/node_modules/@elastic/transport/lib/Transport.js:626:54)
+lab3-kibana  |     at processTicksAndRejections (node:internal/process/task_queues:104:5)
+lab3-kibana  |     at /usr/share/kibana/node_modules/@elastic/transport/lib/middleware/OpenTelemetry.js:82:40
+lab3-kibana  |     at value (/usr/share/kibana/node_modules/@elastic/transport/lib/middleware/OpenTelemetry.js:79:24)
+lab3-kibana  |     at next (/usr/share/kibana/node_modules/@elastic/transport/lib/middleware/MiddlewareEngine.js:40:32)
+lab3-kibana  |     at MiddlewareEngine.run (/usr/share/kibana/node_modules/@elastic/transport/lib/middleware/MiddlewareEngine.js:42:16)
+lab3-kibana  |     at KibanaTransport.request (/usr/share/kibana/node_modules/@elastic/transport/lib/Transport.js:680:29)
+lab3-kibana  |     at KibanaTransport.request (/usr/share/kibana/node_modules/@kbn/core-elasticsearch-client-server-internal/src/create_transport.js:76:16)
+lab3-kibana  |     at Ilm.putLifecycle (/usr/share/kibana/node_modules/@elastic/elasticsearch/lib/api/api/ilm.js:432:16)
+lab3-kibana  |     at retryTransientEsErrors (/usr/share/kibana/node_modules/@kbn/alerting-plugin/server/lib/retry_transient_es_errors.js:22:12)
+lab3-kibana  |     at createOrUpdateIlmPolicy (/usr/share/kibana/node_modules/@kbn/alerting-plugin/server/alerts_service/lib/create_or_update_ilm_policy.js:71:5)
+lab3-kibana  |     at installFn (/usr/share/kibana/node_modules/@kbn/alerting-plugin/server/alerts_service/alerts_service.js:223:32)
+lab3-kibana  |     at install (/usr/share/kibana/node_modules/@kbn/alerting-plugin/server/alerts_service/lib/install_with_timeout.js:34:7)
+lab3-kibana  |     at installWithTimeout (/usr/share/kibana/node_modules/@kbn/alerting-plugin/server/alerts_service/lib/install_with_timeout.js:51:5)
+lab3-kibana  |     at async Promise.all (index 0)
+lab3-kibana  |     at AlertsService.initializeCommon (/usr/share/kibana/node_modules/@kbn/alerting-plugin/server/alerts_service/alerts_service.js:222:7)

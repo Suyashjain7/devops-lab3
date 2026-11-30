@@ -1,0 +1,24 @@
+PRACTICAL 4 - DEVSECOPS CI/CD SECURITY PIPELINE
+
+Security Scanner: Trivy 0.76.2
+CI/CD Tool: Jenkins 2.580.2
+
+BUILD 1:
+Result: FAILURE
+Vulnerability: CVE-2018-18074
+Severity: HIGH
+Dependency: requests 2.19.1
+Security Gate: BLOCKED PIPELINE
+
+REMEDIATION:
+Updated requests to 2.34.2
+
+BUILD 2:
+Result: SUCCESS
+HIGH Vulnerabilities: 0
+CRITICAL Vulnerabilities: 0
+Application Build Check: PASSED
+
+FINAL RESULT:
+Automated vulnerability scanning successfully
+integrated into Jenkins CI/CD pipeline.

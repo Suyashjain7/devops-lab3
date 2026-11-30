@@ -1,0 +1,21 @@
+
+PLAY [Configure web server using Ansible] **************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [localhost]
+
+TASK [Update package index] ****************************************************
+ok: [localhost]
+
+TASK [Install Nginx] ***********************************************************
+ok: [localhost]
+
+TASK [Configure custom web page] ***********************************************
+ok: [localhost]
+
+TASK [Ensure Nginx is running] *************************************************
+ok: [localhost]
+
+PLAY RECAP *********************************************************************
+localhost                  : ok=5    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+

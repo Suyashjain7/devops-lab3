@@ -1,0 +1,23 @@
+[0m[1mdocker_image.nginx: Creating...[0m[0m
+[0m[1mdocker_image.nginx: Creation complete after 2s [id=sha256:fb4658584bd9a916ffb6f6e365f97c25cfdb2923801f551ea08356e695f14ff7nginx:alpine][0m
+[0m[1mdocker_container.nginx[2]: Creating...[0m[0m
+[0m[1mdocker_container.nginx[1]: Creating...[0m[0m
+[0m[1mdocker_container.nginx[0]: Creating...[0m[0m
+[0m[1mdocker_container.nginx[1]: Creation complete after 4s [id=9e7d9aedadde50ed23d2ba44a290d1e8580bdfe42ced9e7d067120d14393b078][0m
+[0m[1mdocker_container.nginx[2]: Creation complete after 5s [id=ca3be1fc634f8a42bc368b6733aab14ce8355407ba85b49c00354852b6be4a67][0m
+[0m[1mdocker_container.nginx[0]: Creation complete after 5s [id=e88271da233f265ad36a3286b1685db265e55191faa992452af776b5d5f7f935][0m
+[0m[1m[32m
+Apply complete! Resources: 4 added, 0 changed, 0 destroyed.[0m
+[0m[1m[32m
+Outputs:
+
+[0mcontainer_names = [
+  "lab3-terraform-nginx-1",
+  "lab3-terraform-nginx-2",
+  "lab3-terraform-nginx-3",
+]
+web_urls = [
+  "http://localhost:8081",
+  "http://localhost:8082",
+  "http://localhost:8083",
+]

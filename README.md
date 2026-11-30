@@ -1,66 +1,38 @@
 # DevOps Lab 3 – Monitoring, Logging & DevSecOps
 
-Practical work for the DevOps Lab 3 course, covering infrastructure automation, centralized logging, CI/CD security, application monitoring, feature flags and automated testing.
+Repository for the DevOps Lab 3 practical work.
 
 ## Practicals
 
-| Practical | Topic | Main tools |
-|---|---|---|
-| 01 | Ansible Infrastructure Automation | Ansible |
-| 02 | Terraform Infrastructure | Terraform |
-| 03 | Centralized Logging with ELK | Elasticsearch, Logstash, Kibana, Docker Compose |
-| 04 | DevSecOps CI/CD Security Pipeline | Jenkins, Trivy, Python |
-| 05 | Prometheus and Grafana Monitoring | Prometheus, Grafana, Flask, Docker Compose |
-| 06 | Feature Flags and Testing | Flask, pytest, Selenium, Locust |
-| 07 | Monitoring, Logging and DevSecOps Report | ELK, Prometheus, Grafana, Jenkins, Trivy |
+| Practical | Work |
+|---|---|
+| 01 | Ansible Infrastructure Automation |
+| 02 | Terraform Infrastructure |
+| 03 | Centralized Logging with Elasticsearch, Logstash and Kibana (ELK) |
+| 04 | DevSecOps CI/CD Security Pipeline using Jenkins and Trivy |
+| 05 | Application Monitoring using Prometheus and Grafana |
+| 06 | Feature Flags, Load Testing and Selenium/Pytest Automation |
+| 07 | Integrated Monitoring, Logging and DevSecOps Report |
 
-## Repository structure
+## Technology Stack
 
-Each practical is maintained in its own directory:
+- Ansible
+- Terraform
+- Docker and Docker Compose
+- Elasticsearch, Logstash and Kibana
+- Jenkins and Trivy
+- Prometheus and Grafana
+- Python and Flask
+- pytest, Selenium and Locust
 
-- `Practical-01-Ansible-Infrastructure-Automation/`
-- `Practical-02-Terraform-Infrastructure/`
-- `Practical-03-Centralized-Logging-ELK/`
-- `Practical-04-DevSecOps-CI-CD/`
-- `Practical-05-Prometheus-Grafana-Monitoring/`
-- `Practical-06-Feature-Flags-Testing/`
+## Repository Layout
 
-Practical folders include the relevant application/configuration files and available terminal outputs, reports and screenshots.
+Each practical is stored in its own directory. Configuration files, source code, terminal outputs and practical screenshots are retained with the corresponding practical where available.
 
-## Implementation highlights
+## Run
 
-### Centralized logging
-Nginx access logs are processed by Logstash, indexed in Elasticsearch and explored in Kibana. The captured Kibana dashboard includes record count, HTTP response distribution, request method, client IP and event activity visualizations.
-
-### DevSecOps pipeline
-A Jenkins pipeline runs Trivy dependency scanning and an application build check. The recorded first scan identified CVE-2018-18074 in `requests` 2.19.1. The dependency was updated to 2.34.2 and the recorded clean rescan reported zero vulnerabilities for `requirements.txt`.
-
-### Application monitoring
-Prometheus scrapes metrics from the demo Flask application. Grafana visualizes total HTTP requests, requests by endpoint, HTTP status codes, request rate and average response time. The captured metrics include 41 HTTP requests: 20 to `/`, 20 to `/health` and 1 to `/favicon.ico`.
-
-### Feature flags and automated testing
-A Flask demonstration application uses the `FEATURE_NEW_DASHBOARD` environment variable to switch between the classic and new dashboard. pytest covers feature-flag states and API endpoints; Selenium verifies the browser UI and API behaviour. Locust is used for load testing.
-
-## Technology stack
-
-Ansible · Terraform · Docker · Docker Compose · Elasticsearch · Logstash · Kibana · Jenkins · Trivy · Prometheus · Grafana · Python · Flask · pytest · Selenium · Locust
-
-## Running a practical
-
-Open its practical directory and review the included configuration before running it. For Docker Compose practicals:
-
-```bash
-docker compose up -d
-docker compose ps
-```
-
-Stop services when finished:
-
-```bash
-docker compose down
-```
+Open the relevant practical directory and follow its configuration files and commands. For Docker Compose-based practicals, review `docker-compose.yml` before running `docker compose up -d`.
 
 ## Author
 
-**Suyash Jain**  
-B.Tech – Computer Science and Engineering
+Suyash Jain

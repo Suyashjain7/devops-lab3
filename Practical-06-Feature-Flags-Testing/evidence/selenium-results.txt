@@ -1,0 +1,5 @@
+PASS: Homepage and feature flag verified
+PASS: Health endpoint verified
+PASS: Feature flags API verified
+PASS: Application data API verified
+ALL SELENIUM TESTS PASSED

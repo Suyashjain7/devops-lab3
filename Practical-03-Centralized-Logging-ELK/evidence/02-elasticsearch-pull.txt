@@ -1,0 +1,27 @@
+9.5.7: Pulling from elasticsearch/elasticsearch
+c23374398181: Pulling fs layer
+224d03034ad1: Pulling fs layer
+bc3e3ae0699b: Pulling fs layer
+59f0a5b91329: Pulling fs layer
+af8b15c7c36c: Pulling fs layer
+a9f066824af2: Pulling fs layer
+e95aa58ab3f1: Pulling fs layer
+902e7aced8fb: Pulling fs layer
+d6792e4dac54: Pulling fs layer
+bd9ddc54bea9: Pulling fs layer
+c316205a061d: Pulling fs layer
+76dcfcda5647: Pulling fs layer
+59f0a5b91329: Download complete
+d6792e4dac54: Download complete
+c316205a061d: Download complete
+902e7aced8fb: Download complete
+bd9ddc54bea9: Download complete
+af8b15c7c36c: Download complete
+a9f066824af2: Download complete
+c23374398181: Download complete
+c23374398181: Pull complete
+a9f066824af2: Pull complete
+d6792e4dac54: Pull complete
+902e7aced8fb: Pull complete
+bd9ddc54bea9: Pull complete
+failed to copy: httpReadSeeker: failed open: failed to do request: Get "https://docker.elastic.co/v2/elasticsearch/elasticsearch/blobs/sha256:76dcfcda5647279a0f4a8a5dfb3f4860a1c5b8eb04584fca2f17ff8e9bd0453b": dialing docker.elastic.co:443 container via direct connection because Docker Desktop has no HTTPS proxy: connecting to docker.elastic.co:443: dial tcp: lookup docker.elastic.co: no such host

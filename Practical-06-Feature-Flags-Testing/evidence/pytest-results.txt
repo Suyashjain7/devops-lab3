@@ -1,0 +1,14 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /mnt/d/DevOps/Lab3/Practical-06-Feature-Flags-Testing/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /mnt/d/DevOps/Lab3/Practical-06-Feature-Flags-Testing
+plugins: locust-2.47.0
+collecting ... collected 5 items
+
+tests/test_app.py::test_feature_flag_disabled PASSED                     [ 20%]
+tests/test_app.py::test_feature_flag_enabled PASSED                      [ 40%]
+tests/test_app.py::test_health_endpoint PASSED                           [ 60%]
+tests/test_app.py::test_feature_flags_api PASSED                         [ 80%]
+tests/test_app.py::test_application_data PASSED                          [100%]
+
+============================== 5 passed in 9.13s ===============================

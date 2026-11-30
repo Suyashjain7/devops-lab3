@@ -1,0 +1,39 @@
+---
+- name: Configure web server using Ansible
+  hosts: web
+  become: true
+
+  tasks:
+    - name: Update package index
+      ansible.builtin.apt:
+        update_cache: true
+        cache_valid_time: 3600
+
+    - name: Install Nginx
+      ansible.builtin.apt:
+        name: nginx
+        state: present
+
+    - name: Configure custom web page
+      ansible.builtin.copy:
+        dest: /var/www/html/index.html
+        owner: root
+        group: root
+        mode: '0644'
+        content: |
+          <!DOCTYPE html>
+          <html>
+          <head>
+            <title>Lab 3 Ansible</title>
+          </head>
+          <body>
+            <h1>Lab 3: Ansible Infrastructure Automation</h1>
+            <p>Nginx configured successfully using Ansible.</p>
+          </body>
+          </html>
+
+    - name: Ensure Nginx is running
+      ansible.builtin.service:
+        name: nginx
+        state: started
+        enabled: true

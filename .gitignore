@@ -1,0 +1,30 @@
+# Python
+**/.venv/
+**/venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+
+# Node
+**/node_modules/
+
+# Terraform
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+# Keep .terraform.lock.hcl in version control.
+
+# Secrets and local environment
+**/.env
+**/.env.*
+!**/.env.example
+**/*.pem
+**/*.key
+**/id_rsa*
+
+# Operating system / editor
+.DS_Store
+Thumbs.db
+.vscode/

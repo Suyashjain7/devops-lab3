@@ -1,0 +1,54 @@
+pipeline {
+    agent any
+
+    options {
+        timestamps()
+    }
+
+    environment {
+        LAB_DIR = '/mnt/d/DevOps/Lab3/Practical-04-DevSecOps-CI-CD'
+    }
+
+    stages {
+        stage('Verify Environment') {
+            steps {
+                sh '''
+                    echo "DevSecOps Pipeline Started"
+                    trivy --version
+                    test -f "$LAB_DIR/app.py"
+                    test -f "$LAB_DIR/requirements.txt"
+                '''
+            }
+        }
+
+        stage('Trivy Security Scan') {
+            steps {
+                sh '''
+                    cd "$LAB_DIR"
+                    trivy fs \
+                      --scanners vuln \
+                      --severity HIGH,CRITICAL \
+                      --exit-code 1 .
+                '''
+            }
+        }
+
+        stage('Application Build Check') {
+            steps {
+                sh '''
+                    cd "$LAB_DIR"
+                    python3 -m py_compile app.py
+                '''
+            }
+        }
+    }
+
+    post {
+        success {
+            echo 'Security pipeline completed successfully!'
+        }
+        failure {
+            echo 'Pipeline blocked: Security vulnerabilities detected.'
+        }
+    }
+}
